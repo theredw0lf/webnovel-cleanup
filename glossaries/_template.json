@@ -1,0 +1,26 @@
+{
+  "ip": "Series Name",
+  "author": "Author Name",
+  "terms": {
+    "Character Full Name": "Phonetic Respelling",
+    "Place Name": "Phonetic Respelling"
+  },
+  "honorifics": [
+    [
+      "sama",
+      "sah-mah"
+    ],
+    [
+      "san",
+      "sahn"
+    ],
+    [
+      "kun",
+      "koon"
+    ],
+    [
+      "chan",
+      "chahn"
+    ]
+  ]
+}
